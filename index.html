@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SystemCraft · Case studies: IRCTC Tatkal and Income Tax e-filing</title>
+<meta name="description" content="Two real-world surges, guesstimated, broken and fixed with SystemCraft's engine rules. Interactive, no AI, no database." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23a4532c'/><path d='M9 21l5-10 4 7 2-3 3 6' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">◆</span> SystemCraft <span class="crumb">/ Case studies</span></div>
+  <nav class="tabs" role="tablist">
+    <button class="tab" data-tab="problem" role="tab">Problem</button>
+    <button class="tab" data-tab="solution" role="tab">Solution</button>
+    <button class="tab" data-tab="justification" role="tab">Justification</button>
+    <span class="tab-ink"></span>
+  </nav>
+  <div class="topright"><span class="chip">Computed in your browser</span><span class="chip">No AI · no database</span></div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-title">Real-world surges</div>
+    <div id="caseList"></div>
+    <div class="side-note">
+      <b>How to read these.</b> The traffic numbers are our guesstimates, anchored on public records. The capacities and prices are the
+      same ones SystemCraft's engine uses (the organiser's AWS price chart). Move any slider: every number recalculates here, in your browser.
+    </div>
+    <div class="legend">
+      <div><span class="dot healthy"></span>Healthy &lt; 70%</div>
+      <div><span class="dot warning"></span>Warning 70–95%</div>
+      <div><span class="dot critical"></span>Critical ≥ 95%</div>
+    </div>
+  </aside>
+  <main id="main"></main>
+</div>
+<footer class="foot">Team Dexter · Crest Data Hackathon 2.0 · Built with SystemCraft's rules. Guesstimates for education, not official figures.</footer>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
